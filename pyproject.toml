@@ -40,7 +40,7 @@ dependencies = [
     "hop-client >=0.10,<1.0",
     "python-dateutil <3",
     "requests >=2,<3",
-    "tomtoolkit @ git+https://github.com/TOMToolkit/tom_base.git@1652-python-310-eol-in-october-2026",
+    "tomtoolkit (>=3.3.0a)",
     "django-filter >=23.0,<30.0",
     "healpix-alchemy >=1.1.0,<2.0",
     "astropy-healpix >=1.0,<2.0",
