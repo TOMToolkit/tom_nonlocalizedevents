@@ -27,6 +27,7 @@ def boot_django() -> None:
     settings.configure(
         BASE_DIR=BASE_DIR,
         DEBUG=True,
+        TARGET_TYPE='SIDEREAL',
         SECRET_KEY='test-harness-secret-key-unsuitable-for-production',
         # The healpix/SQLAlchemy layer requires postgres (the template harness
         # uses sqlite). Defaults match both the CI service container and a
